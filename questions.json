@@ -1,0 +1,122 @@
+{
+  "heading": "Future Perfect and Perfect Continuous Tense",
+  "topics": [
+    {
+      "heading": "Future Perfect and Perfect Continuous Tense",
+      "questions":[
+  {
+    "questionNo": 1,
+    "question": "Which of the following sentences is NOT in the future perfect tense?",
+    "options": [
+      "By the end of the day, she will have corrected all the essays.",
+      "Before next term, we will have read five novels in class.",
+      "By this time tomorrow, I will have been travelling for twelve hours.",
+      "By 2027, the government will have implemented new policies on education."
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 2,
+    "question": "Which of the following pairs of sentences are using the future perfect and future perfect continuous simultaneously?",
+    "options": [
+      "By June, I will have painted the house. / By June, I will have been painting the house.",
+      "By June, I will paint the house. / By June, I will be painting the house.",
+      "By June, I have painted the house. / By June, I had painted the house.",
+      "By June, I painted the house. / By June, I paint the house."
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": "Choose the correct form to complete the sentence in the negative future perfect continuous tense:<br><b>By the time the guests arrive, she __________ (cook) for more than two hours.</b>",
+    "options": [
+      "will not have cooked",
+      "will not cook",
+      "will not be cooking",
+      "will not have been cooking"
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 4,
+    "question": "Which option correctly transforms the following into a question in the future perfect tense?<br><b>By next month, they will have completed the bridge.</b>",
+    "options": [
+      "They will have completed the bridge by next month?",
+      "By next month, have they completed the bridge?",
+      "Will they have completed the bridge by next month?",
+      "Will they be completing the bridge by next month?"
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 5,
+    "question": "Why is the following sentence in the future perfect tense?<br><b>By the time the concert starts, we will have taken our seats.</b>",
+    "options": [
+      "Because it shows an action completed before another future event.",
+      "Because it describes an action continuing until a future time.",
+      "Because it refers to a repeated past habit.",
+      "Because it shows an event happening right now."
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": "Which of the following sentences correctly shows the future perfect continuous tense?",
+    "options": [
+      "By next winter, she will have knitted twenty scarves.",
+      "By next winter, she will be knitting scarves.",
+      "By next winter, she will knit twenty scarves.",
+      "By next winter, she will have been knitting scarves for a whole year."
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 7,
+    "question": "Which option correctly changes this sentence into a negative question in the future perfect tense?<br><b>He will have solved the puzzle by tomorrow.</b>",
+    "options": [
+      "Has he not solved the puzzle by tomorrow?",
+      "Will he not have solved the puzzle by tomorrow?",
+      "Will he not be solving the puzzle by tomorrow?",
+      "Will he not solved the puzzle by tomorrow?"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": "Why is the following sentence in the future perfect tense?<br><b>By the time we reach the station, the train will have left.</b>",
+    "options": [
+      "Because it shows an action that is happening at the same time.",
+      "Because it shows an action that will continue until a future moment.",
+      "Because it shows an action completed before another future event.",
+      "Because it shows a habitual action from the past."
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 9,
+    "question": "Complete the sentence in the future perfect continuous tense:<br><b>By the end of the semester, they __________ (study) economics for five months.</b>",
+    "options": [
+      "will study",
+      "will have studied",
+      "will have been studying",
+      "will be studying"
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 10,
+    "question": "Which pair of sentences <b>best shows the difference between future perfect and future perfect continuous</b>?",
+    "options": [
+      "By July, she will have read five novels. / By July, she will have been reading novels for five months.",
+      "By July, she reads novels. / By July, she has read novels.",
+      "She read five novels. / By July, she was reading novels.",
+      "She will read five novels. / By July, she will be reading novels."
+    ],
+    "answer": 0
+  }
+]
+
+
+    }
+  ]
+}
